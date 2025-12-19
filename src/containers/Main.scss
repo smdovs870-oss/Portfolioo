@@ -5,3 +5,10 @@
   color: white;
   transition: "0.1s";
 }
+.main, .greet-main {
+  width: 90%;         // istədiyin max genişlik
+  max-width: 1200px;  // səhifə çox böyükdürsə limit
+  margin: 0 auto;     // mərkəzə alır
+  padding: 0 15px;    // kenarlardan boşluq verir
+}
+

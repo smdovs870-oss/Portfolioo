@@ -1,18 +1,14 @@
-import React, {useContext} from "react";
+import React, { useContext } from "react";
 import "./Podcast.scss";
-import {podcastSection} from "../../portfolio";
-import {Fade} from "react-reveal";
+import { podcastSection } from "../../portfolio";
+import { Fade } from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function Podcast() {
-  const {isDark} = useContext(StyleContext);
+  const { isDark } = useContext(StyleContext);
 
-  if (!podcastSection)
-    console.error("podcastSection object for Podcast section is missing");
+  if (!podcastSection || !podcastSection.display) return null;
 
-  if (!podcastSection.display) {
-    return null;
-  }
   return (
     <Fade bottom duration={1000} distance="20px">
       <div className="main">
@@ -28,25 +24,19 @@ export default function Podcast() {
             {podcastSection.subtitle}
           </p>
         </div>
+
         <div className="podcast-main-div">
-          {podcastSection.podcast.map((podcastLink, i) => {
-            if (!podcastLink) {
-              console.log(
-                `Podcast link for ${podcastSection.title} is missing`
-              );
-            }
-            return (
-              <div key={i}>
-                <iframe
-                  className="podcast"
-                  src={podcastLink}
-                  frameBorder="0"
-                  scrolling="no"
-                  title="Podcast"
-                ></iframe>
-              </div>
-            );
-          })}
+          {/* Buraya istədiyin iframe-ləri birbaşa əlavə et */}
+          <div className="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/LAfqVQoGmUg?si=Oz1rTUIREy9pvEjW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+
+          <div className="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/HExSy18IAdo?si=roVjhKXDWPcL9Ask" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div className="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/XaJkaxeavQc?si=4OjGxbtVOr6xx7d9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
         </div>
       </div>
     </Fade>

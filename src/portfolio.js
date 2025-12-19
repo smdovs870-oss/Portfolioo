@@ -5,6 +5,7 @@
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
 
+
 // Splash Screen
 
 const splashScreen = {
@@ -16,14 +17,15 @@ const splashScreen = {
 // Summary And Greeting Section
 
 const illustration = {
-  animated: true // Set to false to use static SVG
+  animated: true, // statik şəkil üçün false
 };
 
+
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Samad Samadov",
+  title: "Hi all, I'm Samad",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "A passionate Frontend Software Developer 🚀 having an experience of building Web and applications with JavaScript / Reactjs / Nodejs /  and some other cool libraries and frameworks."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
@@ -33,13 +35,10 @@ const greeting = {
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/smdovs870-oss",
+  linkedin: "https://www.linkedin.com/in/s%C9%99m%C9%99d-s%C9%99m%C9%99dov-a1b2512a3/",
+  gmail: "semedsemedov@div.edu.az",
+  facebook: "https://www.facebook.com/samadenlightyou",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -49,75 +48,115 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
+  subTitle: "CRAZY FRONTEND DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Develop highly interactive Front-End User Interfaces for modern web applications"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Build responsive and performant Single Page Applications (SPA)"
+    ),
+    emoji(
+      "⚡ Create Progressive Web Applications (PWA) with a strong focus on UX/UI"
     )
+
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
-  softwareSkills: [
-    {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
-    }
-  ],
-  display: true // Set false to hide this section, defaults to true
+ softwareSkills: [
+  {
+    skillName: "HTML5",
+    fontAwesomeClassname: "fab fa-html5"
+  },
+  {
+    skillName: "CSS3",
+    fontAwesomeClassname: "fab fa-css3-alt"
+  },
+  {
+    skillName: "JavaScript (ES6+)",
+    fontAwesomeClassname: "fab fa-js"
+  },
+  {
+    skillName: "TypeScript",
+    fontAwesomeClassname: "fab fa-js"
+  },
+  {
+    skillName: "React.js",
+    fontAwesomeClassname: "fab fa-react"
+  },
+  {
+    skillName: "Next.js",
+    fontAwesomeClassname: "fab fa-react"
+  },
+  {
+    skillName: "Node.js",
+    fontAwesomeClassname: "fab fa-node"
+  },
+  {
+    skillName: "Redux / Zustand / Context API",
+    fontAwesomeClassname: "fas fa-project-diagram"
+  },
+  {
+    skillName: "Tailwind CSS",
+    fontAwesomeClassname: "fas fa-paint-brush"
+  },
+  {
+    skillName: "SASS / SCSS",
+    fontAwesomeClassname: "fab fa-sass"
+  },
+  {
+    skillName: "Bootstrap 5",
+    fontAwesomeClassname: "fab fa-bootstrap"
+  },
+  {
+    skillName: "Framer Motion",
+    fontAwesomeClassname: "fas fa-wave-square"
+  },
+  {
+    skillName: "Lottie Animations",
+    fontAwesomeClassname: "fas fa-file-video"
+  },
+  {
+    skillName: "Webpack / Vite",
+    fontAwesomeClassname: "fas fa-cogs"
+  },
+  {
+    skillName: "NPM / Yarn",
+    fontAwesomeClassname: "fab fa-npm"
+  },
+  {
+    skillName: "REST APIs / GraphQL",
+    fontAwesomeClassname: "fas fa-network-wired"
+  },
+  {
+    skillName: "Progressive Web Apps (PWA)",
+    fontAwesomeClassname: "fas fa-mobile-alt"
+  },
+  {
+    skillName: "Unit Testing / Jest / React Testing Library",
+    fontAwesomeClassname: "fas fa-vial"
+  },
+  {
+    skillName: "Figma / Adobe XD",
+    fontAwesomeClassname: "fas fa-pencil-ruler"
+  },
+  {
+    skillName: "SQL / MongoDB / Firebase",
+    fontAwesomeClassname: "fas fa-database"
+  },
+  {
+    skillName: "Git / GitHub",
+    fontAwesomeClassname: "fab fa-git-alt"
+  },
+  {
+    skillName: "Vercel / Netlify",
+    fontAwesomeClassname: "fas fa-cloud-upload-alt"
+  }
+],
+display: true
+
 };
 
 // Education Section
@@ -126,23 +165,28 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      schoolName: "INNOHUB",
+      logo: require("./assets/images/logo2.png"),
+      subHeader: "Web - programming",
+      duration: "April 2025 - Oktember - 2025",
+      desc: "Actively worked on front-end web development projects, focusing on building modern, responsive, and user-friendly interfaces.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Developed responsive UI components using HTML, CSS, JavaScript, and React",
+        "Improved user experience by optimizing layouts, accessibility, and performance"
       ]
+
+
     },
     {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
+      schoolName: "Div Acedemy",
+      logo: require("./assets/images/div.png"),
+      subHeader: "Web - programming",
+      duration: "April 2025 - Oktember - 2025",
+      desc: "Actively worked on front-end web development projects, focusing on building modern, responsive, and user-friendly interfaces.",
+      descBullets: [
+        "Developed responsive UI components using HTML, CSS, JavaScript, and React",
+        "Improved user experience by optimizing layouts, accessibility, and performance"
+      ]
     }
   ]
 };
@@ -174,30 +218,18 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      role: "Frontend Developer",
+      company: "INNOHUB",
+      companylogo: require("./assets/images/logo2.png"),
+      date: "November 2025 – Present",
+      desc: "Worked on the official website of INNOHUB Innovation Center, contributing to a real-world front-end application built with React.js.",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+        "Developed dynamic and reusable React.js components based on real business and innovation center requirements",
+        "Implemented interactive and responsive user interfaces for real users and ongoing operations"
       ]
+
     },
-    {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    },
-    {
-      role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    }
+  
   ]
 };
 
@@ -213,31 +245,75 @@ const openSource = {
 
 const bigProjects = {
   title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "Clones of the popular web-sites in Azerbaijan and Apps that I created for learning and explore ",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/World-Flag-map-Nell.jpg"),
+      projectName: "All Countries",
+      projectDesc: "Designed and developed a web application that presents essential information about countries with interactive filtering features.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "http://saayahealth.com/"
+          url: "https://olkeler-gp0yct1yy-samads-projects-9f638a2a.vercel.app/"
         }
         //  you can add extra buttons here.
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: require("./assets/images/chatbot.jpeg"),
+      projectName: "Chatbot AI",
+      projectDesc: "Developed a simple AI chatbot capable of handling basic user commands through predefined logic. Implemented core chatbot functionalities such as coin flipping, dice rolling, and retrieving the current date. Designed a clean front-end interface and handled user input and responses using JavaScript logic. Written by React library.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "http://nextu.se/"
+          url: "https://chatbotsamad.netlify.app/"
         }
       ]
-    }
+    },
+    {
+      image: require("./assets/images/turbo.png"),
+      projectName: "Turbo.az Clone",
+      projectDesc: "Clone of car trading web-site",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://turbo-az-rho.vercel.app/"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/atb_logo_png2.png"),
+      projectName: "Turbo.az Clone",
+      projectDesc: "Clone of car Bank web-site",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://atbbank.vercel.app/"
+        }
+      ]
+    },
+     {
+      image: require("./assets/images/Rock+Paper+Scissors+Logo.webp"),
+      projectName: "Rock Paper Scissors Game",
+      projectDesc: "Rock Paper Scissors Game",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://rockpaperscissors-olive.vercel.app/"
+        }
+      ]
+    },
+     {
+      image: require("./assets/images/air.png"),
+      projectName: "Weather Forecast App",
+      projectDesc: "Weather Forecast App",
+      footerLink: [
+        {
+          name: "Visit Website",
+          url: "https://hava-aqqinda.vercel.app/"
+        }
+      ]
+    },
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -292,7 +368,7 @@ const achievementSection = {
       image: require("./assets/images/pwaLogo.webp"),
       imageAlt: "PWA Logo",
       footerLink: [
-        {name: "Certification", url: ""},
+        { name: "Certification", url: "" },
         {
           name: "Final Project",
           url: "https://pakistan-olx-1.firebaseapp.com/"
@@ -300,7 +376,6 @@ const achievementSection = {
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
 };
 
 // Blogs Section
@@ -308,7 +383,7 @@ const achievementSection = {
 const blogSection = {
   title: "Blogs",
   subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
+    "With Love for Developing cool stuff, I love to read what others write about tech stuff I find interesting.",
   displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
   blogs: [
     {
@@ -324,7 +399,7 @@ const blogSection = {
         "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
@@ -343,21 +418,20 @@ const talkSection = {
       event_url: "https://www.facebook.com/events/2339906106275053/"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
-
-  // Please Provide with Your Podcast embeded Link
-  podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
+  title: "YouTube 🎬",
+  subtitle: "My YouTube videos about tech and development.",
+  videos: [
+    "https://youtu.https://www.youtube.com/watch?v=HExSy18IAdo/HExSy18IAdo?si=JFB1aOlEvNgmNaCP",
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
+
 
 // Resume Section
 const resumeSection = {
@@ -372,8 +446,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+  number: "+994 50 648 56 55",
+  email_address: "semedsemedov@div.edu.az"
 };
 
 // Twitter Section

@@ -1,33 +1,24 @@
 @import "../../_globalColor";
 
-.main {
-  width: 90%;
-  padding: 20px 10px;
-  margin: 0px auto;
-  margin-top: 4rem;
-}
 .greet-main {
   width: 90%;
   padding: 20px 10px;
-  margin: 0px auto;
-  margin-top: 2rem;
+  margin: 2rem auto 0 auto;
 }
 
 .greeting-main {
   display: flex;
-}
-
-.subTitle {
-  color: $subTitle !important;
-}
-
-.greeting-main {
-  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .greeting-main > * {
   flex: 1;
   margin-bottom: 30px;
+}
+
+.subTitle {
+  color: $subTitle !important;
 }
 
 .empty-div {
@@ -38,6 +29,7 @@
   display: flex;
   margin-top: 40px;
 }
+
 .download-link-button {
   text-decoration: none;
 }
@@ -53,21 +45,16 @@
   line-height: 40px;
 }
 
-.greeting-image-div > img {
-  max-width: 100%;
-  height: auto;
-}
-
 .wave-emoji {
   animation-duration: 1.8s;
   animation-iteration-count: infinite;
   animation-name: wave;
-  display: inline-block;
   transform-origin: 70% 70%;
+  display: inline-block;
 }
 
 @keyframes wave {
-  0% {
+  0%, 50%, 100% {
     transform: rotate(0deg);
   }
   10% {
@@ -82,46 +69,110 @@
   40% {
     transform: rotate(9deg);
   }
-  50% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(0deg);
+}
+
+
+/* ---------------- PROFILE IMAGE AREA ---------------- */
+
+.profile-image-wrapper {
+  position: relative;
+  width: 350px;
+  margin: 40px auto 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.profile-image {
+  width: 100%;
+  border-radius: 22px;
+  display: block;
+  transition: 0.4s ease;
+  filter: drop-shadow(0px 0px 8px rgba(0,0,0,0.4));
+}
+
+.profile-image-wrapper:hover .profile-image {
+  transform: scale(1.05);
+  filter: brightness(1.15);
+  box-shadow:
+    0px 0px 35px rgba(0,255,255,0.5),
+    0px 0px 15px rgba(255,255,255,0.4);
+}
+
+/* overlay text */
+.image-overlay {
+  position: absolute;
+  bottom: 18px;
+  opacity: 0;
+  background: rgba(0,0,0,0.55);
+  padding: 6px 14px;
+  border-radius: 12px;
+  transition: 0.4s ease;
+}
+
+.profile-image-wrapper:hover .image-overlay {
+  opacity: 1;
+}
+
+.overlay-text {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  /* neon glow */
+  text-shadow:
+    0px 0px 3px rgba(0,255,255,1),
+    0px 0px 6px rgba(0,255,255,0.8),
+    0px 0px 10px rgba(0,255,255,0.7);
+}
+
+
+/* ---------------- MEDIA ADAPTATION ---------------- */
+
+@media (max-width: 1380px) {
+  .greeting-text { font-size: 50px; }
+  .greeting-text-p { font-size: 20px; }
+}
+
+@media (max-width: 900px) {
+  .profile-image-wrapper {
+    width: 260px;
+    margin-top: 30px;
   }
 }
 
-/* Media Query */
-@media (max-width: 1380px) {
-  .greeting-text {
-    font-size: 50px;
-  }
-  .greeting-text-p {
-    font-size: 20px;
-  }
-}
 @media (max-width: 768px) {
   .button-greeting-div {
     justify-content: space-around;
   }
+
   .greeting-text {
     font-size: 30px;
     text-align: center;
   }
+
   .greeting-text-p {
     font-size: 16px;
     line-height: normal;
     text-align: center;
   }
+
   .greeting-main {
     display: block;
+    text-align: center;
   }
-  .greeting-image-div {
-    height: 256px;
+
+  .profile-image-wrapper {
+    margin: 30px auto 0 auto;
   }
 }
 
 @media (max-width: 320px) {
-  .main {
+  .greet-main {
     width: auto;
   }
 }
